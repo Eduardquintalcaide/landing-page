@@ -1,0 +1,13 @@
+
+
+
+Link para acceder a mi landing:
+https://shiny-puppy-11611d.netlify.app
+
+
+Web en la que he alojado mi landing:
+https://app.netlify.com/projects/shiny-puppy-11611d/overview
+
+
+Formspree (me envía respuestas de formulario a mi correo de IAD)
+https://formspree.io/forms/maqavnno/integration
